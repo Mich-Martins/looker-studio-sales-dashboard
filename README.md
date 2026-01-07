@@ -24,7 +24,7 @@ The dataset was prepared and formatted in **Google Sheets**, with proper data ty
 
 ---
 
-## 🔧 Steps Followed
+##  Steps Followed
 1. Created and structured the sales dataset in Google Sheets  
 2. Formatted date and numeric fields correctly  
 3. Connected Google Sheets to Looker Studio  
@@ -37,15 +37,15 @@ The dataset was prepared and formatted in **Google Sheets**, with proper data ty
 
 ---
 
-## 📈 Final Dashboard
+##  Final Dashboard
 🔗 **Live Dashboard:**  
-*([https://lookerstudio.google.com/s/gyWTe_-t85k](Looker Studio Sales Dashboard))*
+*([https://lookerstudio.google.com/s/gyWTe_-t85k] (Looker Studio Sales Dashboard))*
 
 > The dashboard is interactive and allows users to filter data by date range and region.
 
 ---
 
-## 🖼️ Dashboard Screenshots
+##  Dashboard Screenshots
 Screenshots of the dashboard and key visuals are available in the **`screenshots/`** folder, including:
 - KPI cards
 - Revenue trend over time
@@ -75,5 +75,5 @@ Screenshots of the dashboard and key visuals are available in the **`screenshots
 
 ---
 
-## 📎 Notes
+##  Notes
 This project demonstrates how data analysts can transform spreadsheet-based data into a **professional, web-style dashboard** suitable for client reporting and business decision-making.
